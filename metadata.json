@@ -1,0 +1,6 @@
+{
+  "name": "LAYA - ServiceNow AI-Native Metadata Engine",
+  "description": "Next-generation AI-native infrastructure for ServiceNow teams to translate plain language requirements and BRDs into deployed ServiceNow scoped metadata with schema-aware planning, per-step approvals, and GitOps sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
